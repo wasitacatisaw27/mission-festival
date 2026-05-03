@@ -1,0 +1,36 @@
+.analyzing-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('../assets/결과창-벚꽃.svg') no-repeat center center/cover;
+  background-color: #fbe9eb; 
+  position: relative;
+}
+
+.analyzing-content {
+  text-align: center;
+  z-index: 10;
+}
+
+.analyzing-main-text {
+font-family: inherit; 
+  font-size: 40px; 
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+  animation: fadeIn 1s ease-in;
+}
+
+.analyzing-sub-text {
+  font-family: inherit;
+  font-size: 30px;
+  font-weight: 400;
+  color: #555;
+  animation: fadeIn 1s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

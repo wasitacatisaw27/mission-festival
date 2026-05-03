@@ -1,0 +1,74 @@
+.result-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: url('../assets/성경말씀.svg') no-repeat center center / cover;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.result-frame-canvas {
+  flex: 1;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  width: 100%;
+}
+
+.result-text-area {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 80%;
+  max-width: 800px;
+
+  margin-top: 15vh;   
+ margin-left: 1vw;  
+}
+
+.res-verse-text {
+  font-family: inherit;
+  font-size: 46px; 
+  font-weight: 800; 
+  color: #2c2c2c;
+  line-height: 1.3;
+  letter-spacing: -0.5px; 
+  margin-bottom: 20px;
+  word-break: keep-all;
+}
+
+.res-verse-location {
+  font-family: inherit;
+  font-size: 26px; 
+  font-weight: 500;
+  color: #5a5a5a;
+  margin: 0;
+  opacity: 0.85;
+}
+
+.result-footer {
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.result-footer button {
+  width: auto;
+  margin-top: 10px;
+  min-width: 150px;
+  padding: 12px 40px;
+  font-family: inherit;
+  font-size: 24px;
+  font-weight: 600;
+  color: #444;
+  background-color: rgba(255, 255, 255, 0.7); 
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+

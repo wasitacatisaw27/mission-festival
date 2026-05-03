@@ -1,0 +1,20 @@
+.capsule-full-page {
+  width: 100vw;
+  height: 100vh;
+  /* 유리병과 배경이 합쳐진 이미지 경로를 넣어줘 */
+  background: url('../assets/타임캡슐.svg') no-repeat center center / cover;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 15vh;
+}
+
+.capsule-overlay-text {
+  font-family: inherit;
+  font-size: 24px;
+  color: #666;
+  background-color: rgba(255, 255, 255, 0.4);
+  padding: 10px 20px;
+  border-radius: 20px;
+}

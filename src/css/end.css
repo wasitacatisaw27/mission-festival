@@ -1,0 +1,41 @@
+.final-container {
+  width: 100vw;
+  height: 100vh;
+  background: url('../assets/최종배경.svg') no-repeat center center / cover;
+  display: flex;
+  flex-direction: column;
+  
+  justify-content: center;
+  
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.final-content {
+  font-family: inherit; 
+  font-size: 44px; 
+  font-weight: 700;
+  color: #333;
+  
+
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.final-footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* 주신 버튼 스타일 유지 */
+.final-footer button {
+  width: auto;
+  padding: 14px 50px;
+  font-family: inherit;
+  font-size: 24px;
+  border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+}
